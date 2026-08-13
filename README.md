@@ -2,14 +2,20 @@
 
 ![Coderr Logo](assets/logo/logo_coderr.svg)
 
-Dieses Projekt ist ein einfaches Frontend, das mit **Vanilla JavaScript** (reines JavaScript ohne Frameworks) erstellt wurde. Es wurde speziell entwickelt, um Schülern der **Developer Akademie** mit Backend-Erfahrung den Einstieg in kleinere Frontend-Anpassungen zu erleichtern.
+[![Live Demo](https://img.shields.io/badge/Live-Demo-168C9D?style=for-the-badge&logo=googlechrome&logoColor=white)](https://coderr.juergen-malinowski.de)
+
+> **Live deployment:**  
+> The public live demo is based on the [`deployment`](https://github.com/Juergen-Malinowski/Frontend-Project-Coderr/tree/deployment) branch.  
+> This `main` branch preserves the original reviewed project version.
+
+This project is a simple frontend built with **Vanilla JavaScript** (plain JavaScript without frameworks). It was specifically developed to help **Developer Akademie** students with backend experience get started with smaller frontend adjustments.
 
 ---
 
-## Voraussetzungen
+## Requirements
 
-- Ein funktionierendes Django-Backend (`Coderr/`), das **nicht** in diesem Projekt enthalten ist.
-- Visual Studio Code mit der **Live Server**-Erweiterung oder eine ähnliche Möglichkeit, die `index.html` lokal im Browser zu starten.
+- A working Django backend (`Coderr/`) that is **not** included in this project.
+- Visual Studio Code with the **Live Server** extension or a similar way to launch `index.html` locally in the browser.
 - A separate local backend repository is required for full functionality.
 - The backend must run locally at:
 
@@ -33,11 +39,11 @@ project_coderr/
 
 ---
 
-## Nutzung
+## Usage
 
-1. Stelle sicher, dass das Backend `Coderr/` läuft.
-2. Öffne dieses Projekt in **Visual Studio Code**.
-3. Rechtsklicke auf die Datei `index.html` und wähle **Open with Live Server**, um das Projekt zu starten.
+1. Make sure the `Coderr/` backend is running.
+2. Open this project in **Visual Studio Code**.
+3. Right-click the `index.html` file and select **Open with Live Server** to start the project.
 
 ---
 
@@ -69,26 +75,27 @@ shared/scripts/config.js
 
 ---
 
-## Ziel des Projekts
+## Project Purpose
 
-Dieses Frontend wurde bewusst mit **Vanilla JavaScript** erstellt, um die folgenden Ziele zu erreichen:
+This frontend was intentionally built with **Vanilla JavaScript** to achieve the following goals:
 
-- **Einfacher Einstieg**: Durch den Verzicht auf Frameworks wie React oder Angular bleibt der Code leicht verständlich und nachvollziehbar.
-- **Lernen durch Anpassung**: Schüler können den Code anpassen, um kleine Änderungen vorzunehmen und Frontend-Konzepte besser zu verstehen.
-- **Backend-Erweiterung**: Das Projekt lässt sich einfach an das bestehende Django-Backend `Coderr/` anbinden.
-
----
-
-## Hinweis
-
-Dieses Projekt ist **ausschließlich für Schüler der Developer Akademie** gedacht und nicht zur freien Nutzung oder Weitergabe freigegeben.
+- **Easy introduction:** By avoiding frameworks such as React or Angular, the code remains easy to understand and follow.
+- **Learning through customization:** Students can modify the code to make smaller adjustments and better understand frontend concepts.
+- **Backend integration:** The project can easily be connected to the existing Django backend `Coderr/`.
 
 ---
 
-## JSDoc - ansehen
+## Notice
 
-1. Navigiere in den Ordner `docs/`
-2. Du kannst das Projekt öffnen mit Doppelklick auf `docs/index.html`, oder im Terminal
-   Windows: `start docs/index.html`
-   macOS: `open docs/index.html`
-   Linus: `xdg-open docs/index.html`
+This project is intended **exclusively for students of Developer Akademie** and is not released for unrestricted use or redistribution.
+
+---
+
+## View JSDoc
+
+1. Navigate to the `docs/` directory.
+2. You can open the project by double-clicking `docs/index.html` or by using the terminal:
+
+   Windows: `start docs/index.html`  
+   macOS: `open docs/index.html`  
+   Linux: `xdg-open docs/index.html`
