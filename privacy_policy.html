@@ -4,7 +4,7 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Coderr/</title>
+    <title>Datenschutz | Coderr</title>
     <link rel="icon" type="image/png" href="./assets/logo/favicon.png" />
 
     <link rel="stylesheet" href="./shared/styles/variables.css">
@@ -17,8 +17,7 @@
 
     <script src="./shared/scripts/redirect.js"></script>
     <script src="./shared/scripts/ui_helper.js"></script>
-    
-    
+
     <script src="./shared/scripts/config.js"></script>
     <script src="./shared/scripts/auth.js"></script>
     <script src="./shared/scripts/api.js"></script>
@@ -30,7 +29,12 @@
 <body onload="setHeader()" onclick="closeAllOpenedElements()">
     <header class="main_header">
 
-        <a class="logo" href="./index.html">
+        <a
+            class="logo"
+            href="./index.html"
+            aria-label="Zur Coderr-Startseite"
+            title="Zur Coderr-Startseite"
+        >
             <img src="./assets/logo/logo_coderr.svg" alt="" srcset="">
         </a>
 
@@ -43,104 +47,322 @@
 
             <h2>1. Allgemeine Hinweise</h2>
             <p>
-                Der Schutz Ihrer persönlichen Daten ist uns wichtig. Diese Datenschutzerklärung informiert darüber,
-                welche personenbezogenen Daten bei der Nutzung dieser Website verarbeitet werden.
-            </p>
-
-            <h2>2. Verantwortliche Stelle</h2>
-            <p>
-                Verantwortlich für die Datenverarbeitung auf dieser Website ist der jeweilige Betreiber
-                des Coderr-Projekts.
-            </p>
-
-            <h2>3. Zweck der Datenverarbeitung</h2>
-            <p>
-                Die Verarbeitung personenbezogener Daten erfolgt ausschließlich zur Bereitstellung
-                der Funktionen dieser Plattform.
+                Diese Datenschutzerklärung informiert darüber, welche
+                personenbezogenen Daten bei der Nutzung der Coderr-Website
+                verarbeitet werden und zu welchen Zwecken dies erfolgt.
             </p>
 
             <p>
-                Dazu gehören insbesondere:
+                Coderr ist ein nicht kommerzielles Portfolio- und
+                Demonstrationsprojekt und dient ausschließlich zu Bewerbungs-
+                und Referenzzwecken.
+            </p>
+
+            <h2>2. Verantwortlicher</h2>
+            <p>
+                Verantwortlich für die Datenverarbeitung ist:
+            </p>
+
+            <p>
+                Jürgen Malinowski<br>
+                Grüner Jäger 1<br>
+                38159 Vechelde
+            </p>
+
+            <p>
+                E-Mail:
+                <a
+                    class="link"
+                    href="mailto:web@juergen-malinowski.de"
+                >
+                    web@juergen-malinowski.de
+                </a>
+            </p>
+
+            <h2>3. Hosting und technische Bereitstellung</h2>
+            <p>
+                Das Frontend der Website wird bei ALL-INKL.COM -
+                Neue Medien Münnich gehostet. Das Backend und die
+                Programmierschnittstelle werden auf Server-Infrastruktur
+                der Hetzner Online GmbH betrieben.
+            </p>
+
+            <p>
+                Beim Aufruf der Website und der API können technisch
+                erforderliche Zugriffsdaten verarbeitet werden. Dazu können
+                insbesondere gehören:
             </p>
 
             <ul>
-                <li>Benutzerregistrierung und Login</li>
-                <li>Verwaltung von Benutzerprofilen</li>
-                <li>Erstellung und Verwaltung von Angeboten</li>
-                <li>Bestellfunktionen</li>
-                <li>Bewertungssystem</li>
-                <li>technische Bereitstellung der API-Kommunikation</li>
+                <li>IP-Adresse</li>
+                <li>Datum und Uhrzeit des Zugriffs</li>
+                <li>aufgerufene Seite oder Ressource</li>
+                <li>HTTP-Statuscode</li>
+                <li>Browser- und Geräteinformationen</li>
+                <li>Referrer-Informationen, sofern vom Browser übermittelt</li>
             </ul>
 
-            <h2>4. Verarbeitete Daten</h2>
             <p>
-                Je nach Nutzung der Plattform können folgende Daten verarbeitet werden:
+                Die Verarbeitung erfolgt zur sicheren, stabilen und
+                funktionsfähigen Bereitstellung der Website sowie zur
+                Erkennung und Analyse technischer Fehler und möglicher
+                Sicherheitsvorfälle.
+            </p>
+
+            <p>
+                Rechtsgrundlage ist Art. 6 Abs. 1 lit. f DSGVO.
+                Das berechtigte Interesse besteht in der sicheren und
+                zuverlässigen Bereitstellung der Portfolio-Demo.
+            </p>
+
+            <h2>4. Registrierung und Benutzerkonto</h2>
+            <p>
+                Nutzer können innerhalb der Demo ein Benutzerkonto anlegen
+                und die bereitgestellten Plattformfunktionen verwenden.
+                Dabei können insbesondere folgende Daten verarbeitet werden:
             </p>
 
             <ul>
                 <li>Benutzername</li>
                 <li>E-Mail-Adresse</li>
-                <li>Passwortdaten (verschlüsselt gespeichert)</li>
+                <li>Passwort</li>
+                <li>Benutzerrolle</li>
                 <li>Profilinformationen</li>
-                <li>Angebots- und Bewertungsdaten</li>
-                <li>technische Zugriffsdaten</li>
+                <li>hochgeladene Profilbilder</li>
+                <li>freiwillig eingegebene Kontakt- und Beschreibungsdaten</li>
             </ul>
 
-            <h2>5. Speicherung von Authentifizierungsdaten</h2>
             <p>
-                Für die Anmeldung verwendet die Plattform Token-basierte Authentifizierung.
-                Authentifizierungsdaten können lokal im Browser gespeichert werden,
-                um angemeldete Sitzungen aufrechtzuerhalten.
+                Passwörter werden nicht im Klartext gespeichert, sondern
+                durch das verwendete Authentifizierungssystem in gehashter
+                Form verarbeitet.
             </p>
 
-            <h2>6. Verwendung von Local Storage</h2>
             <p>
-                Diese Website verwendet den Local Storage des Browsers,
-                um Anmeldedaten und Benutzerinformationen lokal zu speichern.
-                Diese Daten verbleiben ausschließlich im Browser des jeweiligen Nutzers.
+                Die Verarbeitung dient ausschließlich dazu, die Funktionen
+                der Coderr-Demo bereitzustellen. Rechtsgrundlage ist
+                Art. 6 Abs. 1 lit. f DSGVO. Das berechtigte Interesse besteht
+                in der Bereitstellung und Demonstration der entwickelten
+                Webanwendung.
             </p>
 
-            <h2>7. Weitergabe von Daten</h2>
             <p>
-                Es erfolgt keine Weitergabe personenbezogener Daten an Dritte,
-                sofern keine gesetzliche Verpflichtung dazu besteht.
+                Da es sich um eine öffentliche Portfolio-Demo handelt,
+                sollten ausschließlich Test- oder Demodaten verwendet werden.
+                Insbesondere sollten keine sensiblen personenbezogenen Daten
+                oder personenbezogene Daten Dritter eingegeben oder
+                hochgeladen werden.
             </p>
 
-            <h2>8. Entwicklungs- und Demo-Projekt</h2>
+            <h2>5. Angebote, Bestellungen und Bewertungen</h2>
             <p>
-                Dieses Projekt wurde im Rahmen eines Lern- und Entwicklungsprojekts erstellt.
-                Die bereitgestellten Demo-Accounts dienen ausschließlich Test- und Demonstrationszwecken.
-            </p>
-
-            <h2>9. Rechte der Nutzer</h2>
-            <p>
-                Nutzer haben im Rahmen der geltenden Datenschutzgesetze das Recht auf:
+                Bei der Nutzung der Plattform können weitere Daten entstehen,
+                beispielsweise:
             </p>
 
             <ul>
-                <li>Auskunft über gespeicherte Daten</li>
+                <li>Angebote und Angebotsbeschreibungen</li>
+                <li>Bestelldaten</li>
+                <li>Bewertungen</li>
+                <li>Bewertungstexte</li>
+                <li>Zuordnungen zu Benutzerkonten</li>
+            </ul>
+
+            <p>
+                Diese Daten werden benötigt, um die entsprechenden
+                Demonstrationsfunktionen der Anwendung bereitzustellen.
+                Rechtsgrundlage ist Art. 6 Abs. 1 lit. f DSGVO.
+            </p>
+
+            <h2>6. Authentifizierung und Local Storage</h2>
+            <p>
+                Coderr verwendet eine Token-basierte Authentifizierung.
+                Nach erfolgreicher Anmeldung werden für die angemeldete
+                Sitzung Authentifizierungs- und Benutzerinformationen im
+                Local Storage des Browsers gespeichert.
+            </p>
+
+            <p>
+                Dazu gehören insbesondere der Authentifizierungs-Token,
+                der Benutzername und die Benutzer-ID.
+            </p>
+
+            <p>
+                Der Authentifizierungs-Token wird bei geschützten
+                API-Anfragen an das Coderr-Backend übertragen, damit die
+                Anfrage dem angemeldeten Benutzer zugeordnet werden kann.
+            </p>
+
+            <p>
+                Die Speicherung im Local Storage dient ausschließlich der
+                technisch erforderlichen Bereitstellung der vom Nutzer
+                gewünschten angemeldeten Funktionen. Soweit die Speicherung
+                hierfür unbedingt erforderlich ist, erfolgt sie gemäß
+                § 25 Abs. 2 Nr. 2 TDDDG ohne gesonderte Einwilligung.
+            </p>
+
+            <p>
+                Die im Local Storage gespeicherten Daten können durch
+                Abmelden aus der Anwendung beziehungsweise durch Löschen
+                der Website-Daten im Browser entfernt werden.
+            </p>
+
+            <h2>7. Kontaktaufnahme per E-Mail</h2>
+            <p>
+                Bei einer Kontaktaufnahme über
+                web@juergen-malinowski.de werden die mit der E-Mail
+                übermittelten personenbezogenen Daten zur Bearbeitung der
+                Anfrage verarbeitet.
+            </p>
+
+            <p>
+                Die E-Mail-Adresse wird über ALL-INKL.COM bereitgestellt.
+                Eingehende Nachrichten werden technisch an ein
+                GMX-E-Mail-Postfach weitergeleitet. Betreiber des
+                GMX-Dienstes ist die 1&amp;1 Mail &amp; Media GmbH.
+            </p>
+
+            <p>
+                Rechtsgrundlage für die Verarbeitung ist abhängig vom
+                Inhalt der Anfrage Art. 6 Abs. 1 lit. f DSGVO oder,
+                soweit die Kontaktaufnahme der Anbahnung eines
+                Vertragsverhältnisses dient, Art. 6 Abs. 1 lit. b DSGVO.
+            </p>
+
+            <h2>8. Empfänger personenbezogener Daten</h2>
+            <p>
+                Im Rahmen der technischen Bereitstellung können
+                personenbezogene Daten insbesondere durch folgende
+                Dienstleister verarbeitet werden:
+            </p>
+
+            <ul>
+                <li>
+                    ALL-INKL.COM - Neue Medien Münnich
+                    als Hosting- und E-Mail-Dienstleister
+                </li>
+                <li>
+                    Hetzner Online GmbH
+                    als Anbieter der Backend-Server-Infrastruktur
+                </li>
+                <li>
+                    1&amp;1 Mail &amp; Media GmbH
+                    im Rahmen des verwendeten GMX-E-Mail-Postfachs
+                </li>
+            </ul>
+
+            <p>
+                Darüber hinaus werden personenbezogene Daten nur
+                weitergegeben, wenn hierfür eine gesetzliche Verpflichtung
+                besteht oder dies zur Wahrung beziehungsweise Durchsetzung
+                rechtlicher Ansprüche erforderlich ist.
+            </p>
+
+            <h2>9. Speicherdauer</h2>
+            <p>
+                Personenbezogene Daten werden nur so lange gespeichert,
+                wie dies für den jeweiligen Verarbeitungszweck erforderlich
+                ist.
+            </p>
+
+            <p>
+                Benutzerkonten und die damit verbundenen Demo-Daten können
+                bis zur Löschung des Kontos beziehungsweise bis zur
+                Beendigung oder Zurücksetzung der Demo gespeichert bleiben.
+            </p>
+
+            <p>
+                Technische Protokolldaten werden nur so lange gespeichert,
+                wie dies für Betrieb, Fehleranalyse und Sicherheit der
+                Systeme erforderlich ist. Bei einem konkreten
+                Sicherheitsvorfall können relevante Daten für die Dauer
+                der notwendigen Untersuchung länger aufbewahrt werden.
+            </p>
+
+            <p>
+                Daten aus E-Mail-Anfragen werden gelöscht, sobald die
+                Anfrage abschließend bearbeitet wurde und keine gesetzlichen
+                oder sonstigen berechtigten Gründe für eine weitere
+                Aufbewahrung bestehen.
+            </p>
+
+            <h2>10. Rechte betroffener Personen</h2>
+            <p>
+                Betroffene Personen haben nach Maßgabe der gesetzlichen
+                Voraussetzungen insbesondere das Recht auf:
+            </p>
+
+            <ul>
+                <li>Auskunft über die gespeicherten personenbezogenen Daten</li>
                 <li>Berichtigung unrichtiger Daten</li>
                 <li>Löschung personenbezogener Daten</li>
                 <li>Einschränkung der Verarbeitung</li>
+                <li>Datenübertragbarkeit, soweit die Voraussetzungen vorliegen</li>
+                <li>Widerspruch gegen bestimmte Verarbeitungen</li>
             </ul>
 
-            <h2>10. Technische Sicherheit</h2>
             <p>
-                Die Anwendung verwendet technische und organisatorische Sicherheitsmaßnahmen,
-                um personenbezogene Daten bestmöglich zu schützen.
+                Entsprechende Anfragen können an
+                web@juergen-malinowski.de gerichtet werden.
             </p>
 
-            <h2>11. Änderungen dieser Datenschutzerklärung</h2>
+            <h2>11. Beschwerderecht</h2>
             <p>
-                Diese Datenschutzerklärung kann bei technischen oder rechtlichen Änderungen angepasst werden.
+                Betroffene Personen haben das Recht, sich bei einer
+                zuständigen Datenschutz-Aufsichtsbehörde zu beschweren,
+                wenn sie der Ansicht sind, dass die Verarbeitung ihrer
+                personenbezogenen Daten gegen die Datenschutz-Grundverordnung
+                verstößt.
+            </p>
+
+            <h2>12. Technische Sicherheit</h2>
+            <p>
+                Die Übertragung der öffentlich bereitgestellten Website und
+                der Backend-API erfolgt über HTTPS. Zusätzlich werden
+                technische und organisatorische Maßnahmen eingesetzt, um
+                die verarbeiteten Daten angemessen gegen Verlust,
+                Manipulation und unberechtigten Zugriff zu schützen.
+            </p>
+
+            <h2>13. Entwicklungs- und Demo-Projekt</h2>
+            <p>
+                Coderr wurde im Rahmen eines Lern- und
+                Weiterbildungsprojekts entwickelt. Die öffentlich
+                bereitgestellte Anwendung ist keine produktive
+                Freelancer-Plattform und dient ausschließlich als
+                Portfolio-Demonstration.
+            </p>
+
+            <p>
+                Die bereitgestellten Demo-Accounts und Demo-Inhalte dienen
+                ausschließlich Test- und Demonstrationszwecken.
+            </p>
+
+            <h2>14. Änderungen dieser Datenschutzerklärung</h2>
+            <p>
+                Diese Datenschutzerklärung kann angepasst werden, wenn sich
+                technische Funktionen, eingesetzte Dienstleister oder
+                rechtliche Anforderungen ändern.
+            </p>
+
+            <p>
+                Stand: August 2026
             </p>
         </section>
     </main>
+
     <footer class="main_footer pad_l">
-        <a class="logo" href="./index.html">
+        <a
+            class="logo"
+            href="./index.html"
+            aria-label="Zur Coderr-Startseite"
+            title="Zur Coderr-Startseite"
+        >
             <img src="./assets/logo/logo_coderr_light.svg" alt="" srcset="">
         </a>
-        <p>© 2024 Coderr. All rights reserved.</p>
+
+        <p>Coderr – Portfolio-Demo</p>
+
         <div class="d_flex_cc_gm">
             <a class="link" href="./imprint.html">Impressum</a>
             <a class="link" href="./privacy_policy.html">Datenschutz</a>

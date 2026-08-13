@@ -1,16 +1,16 @@
 const GUEST_LOGINS = {
   customer: {
-    username: "KarlKalle",
-    password: "Dagi1234",
+    username: "CreativeCat",
+    password: "Testpass123",
   },
   business: {
-    username: "WillWill",
-    password: "Dagi1234",
+    username: "PixelForge",
+    password: "Testpass123",
   },
 };
 
-const API_BASE_URL = "http://127.0.0.1:8000/api/";
-const STATIC_BASE_URL = "http://127.0.0.1:8000/";
+const API_BASE_URL = "https://api.coderr.juergen-malinowski.de/api/";
+const STATIC_BASE_URL = "https://api.coderr.juergen-malinowski.de/";
 
 const LOGIN_URL = "login/";
 
