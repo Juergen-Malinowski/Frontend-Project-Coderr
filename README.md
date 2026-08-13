@@ -1,4 +1,4 @@
-# Coderr/ Frontend Project
+# Coderr Frontend
 
 ![Coderr Logo](assets/logo/logo_coderr.svg)
 
@@ -8,28 +8,35 @@
 > This branch contains the configuration used for the public portfolio demo.  
 > The [`main`](https://github.com/Juergen-Malinowski/Frontend-Project-Coderr/tree/main) branch preserves the original reviewed project version.
 
-Dieses Projekt ist ein einfaches Frontend, das mit **Vanilla JavaScript** (reines JavaScript ohne Frameworks) erstellt wurde. Es wurde speziell entwickelt, um Schülern der **Developer Akademie** mit Backend-Erfahrung den Einstieg in kleinere Frontend-Anpassungen zu erleichtern.
+Coderr is the frontend of a freelancer platform that connects customers with business users offering development services.
 
-The deployed version is a **non-commercial portfolio and demonstration project** for application and reference purposes.
+The frontend is built with **Vanilla JavaScript** and communicates with a separate Django REST Framework backend.
+
+The deployed version is a **non-commercial portfolio and demonstration project** intended exclusively for application and reference purposes.
 
 ---
 
 ## Live Demo
 
-The deployed Coderr application is available at:
+The deployed Coderr application is available here:
 
 [Open the Coderr Live Demo](https://coderr.juergen-malinowski.de)
 
 The live frontend communicates with the separately deployed Django REST Framework backend.
 
+Backend repository:
+
+[Backend-Project-Coderr](https://github.com/Juergen-Malinowski/Backend-Project-Coderr)
+
 ---
 
-## Voraussetzungen
+## Local Requirements
 
-- Ein funktionierendes Django-Backend (`Coderr/`), das **nicht** in diesem Projekt enthalten ist.
-- Visual Studio Code mit der **Live Server**-Erweiterung oder eine ähnliche Möglichkeit, die `index.html` lokal im Browser zu starten.
-- A separate local backend repository is required for full functionality.
-- For local development, the backend must run at:
+- A running Coderr Django backend
+- Visual Studio Code with the **Live Server** extension or a similar local web server
+- The frontend and backend repositories available locally
+
+For local development, the backend is expected at:
 
 ```text
 http://127.0.0.1:8000/api/
@@ -39,7 +46,7 @@ http://127.0.0.1:8000/api/
 
 ## Project Structure
 
-This frontend is part of a separated full-stack project setup.
+The frontend and backend are maintained in separate repositories.
 
 Recommended local structure:
 
@@ -51,37 +58,36 @@ project_coderr/
 
 ---
 
-## Nutzung
+## Local Setup
 
-1. Stelle sicher, dass das Backend `Coderr/` läuft.
-2. Öffne dieses Projekt in **Visual Studio Code**.
-3. Rechtsklicke auf die Datei `index.html` und wähle **Open with Live Server**, um das Projekt zu starten.
+1. Start the Coderr backend.
+2. Open the frontend project in **Visual Studio Code**.
+3. Open `index.html` with **Live Server**.
+4. Use the application in the browser.
 
 ---
 
 ## Guest Logins
 
-The deployed demo provides predefined guest login buttons for testing.
-
-Configured demo users:
+The deployed demo provides predefined guest accounts for testing.
 
 ```text
 Customer:
-username: CreativeCat
-password: Testpass123
+Username: CreativeCat
+Password: Testpass123
 
 Business:
-username: PixelForge
-password: Testpass123
+Username: PixelForge
+Password: Testpass123
 ```
 
-These accounts are created as part of the backend demo seed data and are intended exclusively for demonstration and testing.
+These accounts are created through the backend demo seed data and are intended exclusively for demonstration and testing.
 
 ---
 
 ## Frontend Configuration
 
-Important configuration file:
+The central frontend configuration is located in:
 
 ```text
 shared/scripts/config.js
@@ -97,45 +103,53 @@ The `main` branch preserves the original local development configuration.
 
 ---
 
-## Ziel des Projekts
+## Project Purpose
 
-Dieses Frontend wurde bewusst mit **Vanilla JavaScript** erstellt, um die folgenden Ziele zu erreichen:
+The frontend provides the user interface for the Coderr platform and connects to the backend REST API.
 
-- **Einfacher Einstieg**: Durch den Verzicht auf Frameworks wie React oder Angular bleibt der Code leicht verständlich und nachvollziehbar.
-- **Lernen durch Anpassung**: Schüler können den Code anpassen, um kleine Änderungen vorzunehmen und Frontend-Konzepte besser zu verstehen.
-- **Backend-Erweiterung**: Das Projekt lässt sich einfach an das bestehende Django-Backend `Coderr/` anbinden.
+It supports the main platform workflows, including:
 
----
+- User registration and login
+- Customer and business profiles
+- Service offers
+- Orders
+- Reviews
+- Guest access for demonstration purposes
 
-## Hinweis
-
-Coderr wurde im Rahmen des Weiterbildungsprogramms der **Developer Akademie GmbH** entwickelt.
-
-Die öffentliche Version dient ausschließlich als **nicht-kommerzielle Portfolio-Demo** zu Bewerbungs- und Referenzzwecken.
-
-Für die von der Developer Akademie bereitgestellten Bestandteile gelten die Bedingungen der im Repository enthaltenen **Developer Akademie Lernlizenz (Nicht-kommerziell)**.
+The frontend was provided as part of the Developer Akademie training project and was connected to the independently implemented Coderr backend.
 
 ---
 
-## JSDoc - ansehen
+## Deployment
 
-1. Navigiere in den Ordner `docs/`.
-2. Du kannst das Projekt mit Doppelklick auf `docs/index.html` öffnen oder im Terminal:
-
-Windows:
+The public demo uses a separated deployment architecture:
 
 ```text
-start docs/index.html
+Browser
+├── Frontend → ALL-INKL
+└── Backend  → Hetzner VM → Nginx → Gunicorn → Django REST Framework
 ```
 
-macOS:
+Frontend:
 
 ```text
-open docs/index.html
+https://coderr.juergen-malinowski.de
 ```
 
-Linux:
+Backend API:
 
 ```text
-xdg-open docs/index.html
+https://api.coderr.juergen-malinowski.de/api/
 ```
+
+---
+
+## License and Portfolio Use
+
+Coderr was developed as part of the **Developer Akademie GmbH** training program.
+
+The public deployment is provided exclusively as a **non-commercial portfolio demo** for application and reference purposes.
+
+Components provided by Developer Akademie are subject to the **Developer Akademie Learning License (Non-commercial)** included in this repository.
+
+See [`LICENSE.md`](LICENSE.md) for details.
