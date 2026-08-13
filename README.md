@@ -2,7 +2,25 @@
 
 ![Coderr Logo](assets/logo/logo_coderr.svg)
 
+[![Live Demo](https://img.shields.io/badge/Live-Demo-168C9D?style=for-the-badge&logo=googlechrome&logoColor=white)](https://coderr.juergen-malinowski.de)
+
+> **Deployment branch:**  
+> This branch contains the configuration used for the public portfolio demo.  
+> The [`main`](https://github.com/Juergen-Malinowski/Frontend-Project-Coderr/tree/main) branch preserves the original reviewed project version.
+
 Dieses Projekt ist ein einfaches Frontend, das mit **Vanilla JavaScript** (reines JavaScript ohne Frameworks) erstellt wurde. Es wurde speziell entwickelt, um Schülern der **Developer Akademie** mit Backend-Erfahrung den Einstieg in kleinere Frontend-Anpassungen zu erleichtern.
+
+The deployed version is a **non-commercial portfolio and demonstration project** for application and reference purposes.
+
+---
+
+## Live Demo
+
+The deployed Coderr application is available at:
+
+[Open the Coderr Live Demo](https://coderr.juergen-malinowski.de)
+
+The live frontend communicates with the separately deployed Django REST Framework backend.
 
 ---
 
@@ -11,7 +29,7 @@ Dieses Projekt ist ein einfaches Frontend, das mit **Vanilla JavaScript** (reine
 - Ein funktionierendes Django-Backend (`Coderr/`), das **nicht** in diesem Projekt enthalten ist.
 - Visual Studio Code mit der **Live Server**-Erweiterung oder eine ähnliche Möglichkeit, die `index.html` lokal im Browser zu starten.
 - A separate local backend repository is required for full functionality.
-- The backend must run locally at:
+- For local development, the backend must run at:
 
 ```text
 http://127.0.0.1:8000/api/
@@ -43,19 +61,21 @@ project_coderr/
 
 ## Guest Logins
 
-The frontend provides predefined guest login buttons for testing.
+The deployed demo provides predefined guest login buttons for testing.
 
-Configured guest users:
+Configured demo users:
 
 ```text
 Customer:
-username: KarlKalle
-password: Dagi1234
+username: CreativeCat
+password: Testpass123
 
 Business:
-username: WillWill
-password: Dagi1234
+username: PixelForge
+password: Testpass123
 ```
+
+These accounts are created as part of the backend demo seed data and are intended exclusively for demonstration and testing.
 
 ---
 
@@ -66,6 +86,14 @@ Important configuration file:
 ```text
 shared/scripts/config.js
 ```
+
+In the `deployment` branch, the frontend communicates with the deployed backend:
+
+```text
+https://api.coderr.juergen-malinowski.de/api/
+```
+
+The `main` branch preserves the original local development configuration.
 
 ---
 
@@ -81,14 +109,33 @@ Dieses Frontend wurde bewusst mit **Vanilla JavaScript** erstellt, um die folgen
 
 ## Hinweis
 
-Dieses Projekt ist **ausschließlich für Schüler der Developer Akademie** gedacht und nicht zur freien Nutzung oder Weitergabe freigegeben.
+Coderr wurde im Rahmen des Weiterbildungsprogramms der **Developer Akademie GmbH** entwickelt.
+
+Die öffentliche Version dient ausschließlich als **nicht-kommerzielle Portfolio-Demo** zu Bewerbungs- und Referenzzwecken.
+
+Für die von der Developer Akademie bereitgestellten Bestandteile gelten die Bedingungen der im Repository enthaltenen **Developer Akademie Lernlizenz (Nicht-kommerziell)**.
 
 ---
 
 ## JSDoc - ansehen
 
-1. Navigiere in den Ordner `docs/`
-2. Du kannst das Projekt öffnen mit Doppelklick auf `docs/index.html`, oder im Terminal
-   Windows: `start docs/index.html`
-   macOS: `open docs/index.html`
-   Linus: `xdg-open docs/index.html`
+1. Navigiere in den Ordner `docs/`.
+2. Du kannst das Projekt mit Doppelklick auf `docs/index.html` öffnen oder im Terminal:
+
+Windows:
+
+```text
+start docs/index.html
+```
+
+macOS:
+
+```text
+open docs/index.html
+```
+
+Linux:
+
+```text
+xdg-open docs/index.html
+```
